@@ -1,0 +1,6 @@
+Python
+Git
+Flask
+Django
+REST API
+SQL

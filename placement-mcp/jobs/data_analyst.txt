@@ -1,0 +1,7 @@
+Python
+SQL
+Excel
+Power BI
+Pandas
+NumPy
+Statistics

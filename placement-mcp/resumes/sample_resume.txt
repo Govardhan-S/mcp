@@ -1,0 +1,16 @@
+Name: John Doe
+
+Email: john@gmail.com
+
+Skills:
+Python
+Linux
+Git
+Docker
+
+Projects:
+Student Management System
+Chatbot using Python
+
+Certifications:
+Python Basics

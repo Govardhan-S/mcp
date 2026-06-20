@@ -1,0 +1,8 @@
+Linux
+Git
+Docker
+Jenkins
+Kubernetes
+Terraform
+AWS
+CI/CD

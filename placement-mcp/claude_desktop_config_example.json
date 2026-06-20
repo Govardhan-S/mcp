@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "placement-assistant": {
+      "command": "d:/mcp/.venv/Scripts/pythonw.exe",
+      "args": [
+        "D:/mcp/placement-mcp/server.py"
+      ]
+    }
+  }
+}
